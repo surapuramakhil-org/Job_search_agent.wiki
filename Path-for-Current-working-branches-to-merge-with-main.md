@@ -4,21 +4,18 @@ Problem with current working branch - do contain entire commit history. merging 
 
 once you have refactored code - `removing LinkedIn automation code is deleting linkedin package in jobs_portals package`
 
+Steps to refactor code - 
 
+1. I will be adding git commit tree (of main), for merging your current tree sync with previous version of main (resolving all merge conflicts) - test you branch stability before moving to next steps
 
-# To remove the entire Git history and make the current state your first commit, follow these steps:
+2. create a branch form current main (note: different git tree/commit history)
 
-1. Check out the branch you want to reset:
+To have the ability to merge with current main, your branches need to be created from main.
 
-```sh
-git checkout <branch-name>
-```
+Now you need to trick git. you need to do copy paste code state from branch of step 1 to this branch
 
-2. Create a new root commit:
+if you do git diff - you can see your delta.
 
-```sh
-git checkout --orphan temp_branch
-```
 
 3. Add all files to the new commit:
 
@@ -29,7 +26,7 @@ git add -A
 4. Commit the changes:
 
 ```sh
-git commit -m "Initial commit"
+git commit -m "<commit message>"
 ```
 
 
