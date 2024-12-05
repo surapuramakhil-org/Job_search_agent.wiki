@@ -13,7 +13,7 @@ The easiest way to remove LinkedIn code is by merging with the main branch, whic
 
 ### Branch Creation
 1. Create a new branch from current main (note: this will have different git tree/commit history)
-2. Copy and paste code state from the branch created in the initial setup
+2. Copy and paste (choose replace file) code state from the branch created in the initial setup
 3. Verify changes using git diff to see the delta
 4. Delete the LinkedIn package from the jobs_portals package
 
