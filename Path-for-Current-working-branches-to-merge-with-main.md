@@ -1,39 +1,36 @@
-Problem with current working branch - do contain entire commit history. merging it with main will bring entire commit tree back.
+**Problem**: The current working branch contains the entire commit history. Merging it with main will bring the entire commit tree back.
 
-# Easiest way of removing LinkedIn code is merging main branch (which do have all refactoring changes which separate main)
+**Solution Overview**
+The easiest way to remove LinkedIn code is by merging with the main branch, which contains all refactoring changes that separate the linkedin functionality. After refactoring, removing LinkedIn automation code simply requires deleting the LinkedIn package in the jobs_portals package.
 
-once you have refactored code - `removing LinkedIn automation code is deleting linkedin package in jobs_portals package`
+## Refactoring Steps
 
-Steps to refactor code - 
+### Initial Setup
+1. Checkout to branch "main_with_git_tree" to access the git commit tree of main
+2. Merge your current branch with "main_with_git_tree" to sync with the main (with commit tree)
+3. Resolve all merge conflicts
+4. Test branch stability before proceeding
 
-1. I will be adding git commit tree (of main), for merging your current tree sync with previous version of main (resolving all merge conflicts) - test you branch stability before moving to next steps
+### Branch Creation
+1. Create a new branch from current main (note: this will have different git tree/commit history)
+2. Copy and paste code state from the branch created in the initial setup
+3. Verify changes using git diff to see the delta
+4. Delete the LinkedIn package from the jobs_portals package
 
-2. create a branch form current main (note: different git tree/commit history)
-
-To have the ability to merge with current main, your branches need to be created from main.
-
-Now you need to trick git. you need to do copy paste code state from branch of step 1 to this branch
-
-If you do git diff - you can see your delta.
-
-
-3. Add all files to the new commit:
-
-```sh
+### Commit and Push Changes
+1.Add all files to the new commit:
+```zsh
 git add -A
 ```
 
-4. Commit the changes:
-
-```sh
+2. Commit the changes:
+```bash
 git commit -m "<commit message>"
 ```
 
-6. push the new branch to the remote repository:
-
-```sh
-git push origin <branch-name> 
+3.Push the new branch:
+```bash
+git push origin <branch-name>
 ```
 
-
-
+Keynote: To successfully merge with the current main, ensure your new branch is created from current main.
