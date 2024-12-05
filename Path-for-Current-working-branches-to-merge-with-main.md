@@ -14,7 +14,7 @@ To have the ability to merge with current main, your branches need to be created
 
 Now you need to trick git. you need to do copy paste code state from branch of step 1 to this branch
 
-if you do git diff - you can see your delta.
+If you do git diff - you can see your delta.
 
 
 3. Add all files to the new commit:
@@ -29,19 +29,11 @@ git add -A
 git commit -m "<commit message>"
 ```
 
-
-5. Delete the old branch and rename the new branch to the old branch name:
-
-```sh
-git branch -D <branch-name>
-git branch -m <branch-name>
-```
-
-6. Force push the new branch to the remote repository:
+6. push the new branch to the remote repository:
 
 ```sh
-git push origin <branch-name> --force
+git push origin <branch-name> 
 ```
 
-Replace <branch-name> with the name of your branch. This will remove the entire Git history and make the current state your first commit.
+
 
