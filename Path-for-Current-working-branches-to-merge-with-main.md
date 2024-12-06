@@ -11,6 +11,8 @@ The easiest way to remove LinkedIn code is by merging with the main branch, whic
 3. Resolve all merge conflicts
 4. Test branch stability before proceeding
 
+`Note: kindly reach out to me for access to this branch. `
+
 ### Branch Creation
 1. Create a new branch from current main (note: this will have different git tree/commit history)
 2. Copy and paste (choose replace file) code state from the branch created in the initial setup
