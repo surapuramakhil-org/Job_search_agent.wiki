@@ -10,16 +10,9 @@ OrbitDB operates as a serverless, peer-to-peer database built on IPFS infrastruc
 - Uses IPFS for data storage and IPFS PubSub for synchronization.
 - Implements CRDTs (Conflict-Free Replicated Data Types) for conflict resolution.
 
-### Performance Constraints
-- Load speed limited to 10-40 entries per second for 1-byte payloads.
-- Database size continuously grows, affecting performance.
-- Requires active peers for state synchronization.
-
 ### Key Limitations
-- Not production-ready, especially regarding IPFS PubSub.
 - Eventually consistent model requires `full dataset replication`.
 - Lacks true distribution capabilities.
-- Requires online peers for current state access.
 
 ## DefraDB Architecture
 DefraDB represents a newer approach to decentralized databases with enhanced features:
@@ -38,8 +31,6 @@ DefraDB represents a newer approach to decentralized databases with enhanced fea
 
 ### Key Limitations
 - `Query functionality limited to local data`.
-- Partial distribution model through subscription-based access.
-- Early stage development with limited encryption features.
 
 ## Comparative Analysis
 
