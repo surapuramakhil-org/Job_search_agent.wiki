@@ -42,6 +42,12 @@ DefraDB represents a newer approach to decentralized databases with enhanced fea
 
 
 
-
-
 Both systems demonstrate the challenges of balancing true peer-to-peer architecture with distributed database capabilities. While OrbitDB focuses on pure P2P functionality, DefraDB attempts to bridge the gap between P2P and distributed systems, though neither fully achieves both objectives simultaneously.
+
+
+
+# 3. Cassandra + libp2p
+
+Cassandra is extremely capable p2p distributed Database (kindly note: here p2p refers to master-master architecture not public p2p like web3, torrent, blockchain)
+
+Approach is to use them as a stack and achieve our goals **(WIP)** 
