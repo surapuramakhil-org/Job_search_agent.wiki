@@ -1,0 +1,1 @@
+their deep dives are good - https://www.hellointerview.com/learn/system-design/deep-dives/elasticsearch
