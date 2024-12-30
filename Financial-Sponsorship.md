@@ -4,6 +4,7 @@ They charge flat 10% fee on every donation
 
 
 Crypto via kivach.org
+https://kivach.org/
 
 Research on crypto
 
