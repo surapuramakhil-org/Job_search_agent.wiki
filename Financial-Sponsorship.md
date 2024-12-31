@@ -37,3 +37,11 @@ Multi-network tokens like USDT, USDC, and Polygon have alternate networks listed
 
 This table provides a comprehensive overview of the most-used cryptocurrencies by liquidity, market cap, and optimal networks for usage across different scenarios.
 
+
+### won't be suppporting these crypos due to low liquidity
+
+| Cryptocurrency              | Market Cap (USD) | Liquidity (USD) |
+|-------------------|------------------|-----------------|
+| Base              | 990,700,000,006  | 38,407          |
+| Polygon zkEVM     | 14,019,738       | 340,008         |
+
