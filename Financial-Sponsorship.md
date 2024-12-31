@@ -1,6 +1,6 @@
 Open Collective - OSC
 
-They charge flat 10% fee on every donation
+ps. They flat 10% fee on every donation
 
 
 Crypto via kivach.org
