@@ -1,8 +1,7 @@
 Open Collective - OSC (this is work in progress)
 
 
-Crypto via kivach.org
-https://kivach.org/
+Crypto via kivach.org - https://giveth.io/
 
 Research on crypto
 
