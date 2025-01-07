@@ -14,13 +14,10 @@ Requirements:
 * Storage constraints (nosql data must be denormaized) (low prioroty as storge cost is alwaays low)
 * <To be added if any requried>
 
-# Context:
-Currently we are using JSON file, want to present the data in a NoSQL and vector databases for bettern llm response + RAG model.
-1. a NoSQL database to store the raw data we collect from the internet before processing it and pushing it into the vector database. As we work with unstructured text data, the flexibility of the NoSQL database fits.
-2. Integrate it with the different job board api's as a unified datawarehouse.
-3. FTI design and the LLM Twin architecture
-
 # Choice 1: MongoDB
+For now the most popular nosql db is mongodb and it has pretty good support for python (https://github.com/mongodb/mongo-python-driver). 
+
+
 
 # Choice 2: Postgres
 
@@ -32,10 +29,20 @@ TBD
 #Reference
 tbd
 
-
-#Decision: **TBD**
-For now the most popular nosql db is mongodb and it has pretty good support for python (https://github.com/mongodb/mongo-python-driver). 
-
 from [@Surapuramakhil](https://github.com/surapuramakhil) <br/>
 mongoDB will be good choice atleaste if we have nested JSON use cases (we don't even have that)
 it lacks ORM Support, not good choice for data requirmetns of complex software modules
+
+# Decision: 
+going with **Postgres** (for covering all rdbms usebases)
+
+### to be added later if needed
+mongo satifying these usecases
+Currently we are using JSON file, want to present the data in a NoSQL and vector databases for bettern llm response + RAG model.
+
+a NoSQL database to store the raw data we collect from the internet before processing it and pushing it into the vector database. As we work with unstructured text data, the flexibility of the NoSQL database fits.
+Integrate it with the different job board api's as a unified datawarehouse.
+FTI design and the LLM Twin architecture
+
+
+
