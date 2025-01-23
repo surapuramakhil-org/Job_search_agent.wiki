@@ -10,5 +10,5 @@ Deepseek chat: https://chat.deepseek.com/a/chat/s/54e9dcbc-de7a-4d60-953d-cf34b5
 
 other tools/repo that needs to be considered.
  
-https://github.com/BerriAI/litellm.  - LLM Proxy/Gateway
-https://github.com/Helicone/helicone - LLM Observability
+- https://github.com/BerriAI/litellm.  - LLM Proxy/Gateway
+- https://github.com/Helicone/helicone - LLM Observability
